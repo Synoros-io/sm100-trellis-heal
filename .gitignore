@@ -1,0 +1,8 @@
+build/
+*.o
+*.cubin
+*.ptx
+__pycache__/
+*.pyc
+.scratch/
+.env
